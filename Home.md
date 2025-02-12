@@ -12,4 +12,3 @@ Desarrollar una solución de red funcional que permita la navegación sin proble
 - [📜 Protocolos y Modelos](./Protocolos_Modelos)
 - [📊 Pruebas y Resultados](./Pruebas_Resultados)
 - [🔗 Referencias](./Referencias)
-- [📌 Actas de Reunión](./Actas_Reunion)
