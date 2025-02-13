@@ -1,6 +1,6 @@
 # 🌐 Lab#1 - Red - Interconexión
 
-Bienvenido a la documentación del proyecto **Lab#1 - Red - Interconexión.** Este laboratorio tiene como objetivo el diseño y configuración de una red de comunicaciones que permita la navegación fluida de Anita Pérez y su familia en el sitio web de Netflix mediante el uso de ** CISCO Packet Tracer.**
+Bienvenido a la documentación del proyecto **Lab#1 - Red - Interconexión.** Este laboratorio tiene como objetivo el diseño y configuración de una red de comunicaciones que permita la navegación fluida de Anita Pérez y su familia en el sitio web de Netflix mediante el uso de **CISCO Packet Tracer**.
 
 El desafío consiste en establecer una solución eficiente para que los miembros de la familia de Anita puedan acceder a netflix.com desde sus computadoras personales y dispositivos móviles, asegurando una conexión estable. Para ello, se abordarán aspectos clave como la configuración de dispositivos de red, la asignación de direcciones IP, la simulación del tráfico de datos, entre otros.
 
