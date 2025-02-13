@@ -7,6 +7,7 @@ Desarrollar una solución de red funcional que permita la navegación sin proble
 
 ## 📖 Contenido de la Wiki
 - [🔧 Configuración de la Red](./Configuracion)
+- [🖥️ Elementos de la Red] 
 - [📡 Tipos y Topologías de Red](./Tipos_Topologias)
 - [🛠️ Arquitecturas y Servicios](./Arquitecturas_Servicios)
 - [📜 Protocolos y Modelos](./Protocolos_Modelos)
