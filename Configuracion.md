@@ -19,3 +19,16 @@ Los nodos intermedios permiten la comunicación entre los dispositivos terminale
 
 * Router – Dispositivo encargado de gestionar y dirigir el tráfico de datos dentro de la red local, además de permitir la conexión con internet.
 * Módem – Convierte señales digitales en analógicas y viceversa, facilitando la conexión de la red doméstica con el proveedor de servicios de internet
+
+### c. Medios de Transmición
+
+* Cable Cobre Directo - Utilizado entre la PC y el reouter, asi como entre el router y el módem con el objetivo de proporcionar conectividad entre los nodos.
+* Cable Coaxial - Se hace uso como medio de transmisión entre el módemy la red del proveedor (Cloud-PT) el cual ofrece un enlace fisico.
+* Wi-fi o WLAN - Lo usamos para la Lapto y el Smartphone para tener accesibilidad a la navegación con internet.
+
+### c. Tipos de Redes
+
+* LAN - Se hace uso del router con el objetivo de crear una red doméstica que interconecta los dispositivos locales en este caso son : PC, Laptop, Smartphone.
+* WLAN - Se usa para tener a disposición una tecnologia inalámbrica (Wi-Fi).
+
+
