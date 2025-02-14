@@ -8,29 +8,47 @@ Este modelo es la plantilla que nos permite guiarnos en cómo los datos se deben
 
 La capa es responsable de la transmisión a través del medio fisico,por ende, debemos asegurarnos que las señales lleguen a los disposivitos,para ello hacemos uso de las siguientes tecnologias:
 
-* Cable de cobre
-* Cable coaxial 
-* Señal inalámbrica
+* Cable de cobre (Ethernet): para conectar dispositivos como la computadora de casa al router con una conexión estable.
+* Cable coaxial: para la comunicación entre el modem y el proveedor de Internet.
+* WiFi (Señal inalámbrica): permitiendo la conexión de dispositivos móviles, como el celular y la laptop de Anita.
 
 ### b. Capa de Enlace de Datos
 
-La capa nos permite proporcionar un direccionamiento fisico (MAC) con el fin de mantener la detección de errores y el contro de acceso en el medio, lo cual, nos permite asegurar que las tramas lleguen al nodo correcto en la red local.Como protocolos usamos el Ethernet (IEEE 802.3).
+En esta capa, se trabaja con la dirección física (MAC) para gestionar el acceso a la red y detectar posibles errores en la transmisión de datos. Se emplean los siguientes estándares y protocolos:
+
+* IEEE 802.3 (Ethernet): para las conexiones por cable.
+* IEEE 802.11 (WiFi): para conexiones inalámbricas.
+
+Estos protocolos garantizan que los datos sean enviados de forma estructurada y lleguen correctamente a cada dispositivo de la red local.
 
 ### c. Capa de Red
 
-En esta capa trabajamos en las direcciones logica IP con el objetivo de determinar las rutas para el envio de paquetes entre la LAN de Ana y los servidores de Netflix en Internet;siento esto muy importante para que nuestra solicitud llegue a su destino y despueste abquirir una respuesta.Tambien como detalle decidimos dejar configurado nuestro router con el protocolo DHCP que nos permite proporcionar automáticamente un host de protocolo de internet (IP) con su dirección IP.
+En esta capa se manejan las direcciones IP y el enrutamiento de paquetes, asegurando que los datos viajen entre la red local y los servidores de Netflix en Internet. Se implementaron:
+
+*Direcciones IP asignadas dinámicamente con DHCP, facilitando la configuración de la red sin intervención manual.
+*El router como puerta de enlace predeterminada (192.168.0.1), permitiendo la comunicación entre los dispositivos locales y el exterior.
+*Manejo de rutas para la correcta entrega de los paquetes, asegurando que las solicitudes de acceso a Netflix lleguen a su destino y las respuestas sean devueltas de manera eficiente.
+
 
 ### d. Capa de Transporte
 
-En esta capa solo tenemos conocimiento que permite gestionar las sesiones de comunicación,el control de flujo de datos y asegurar que los segmentos llegen completos y en orden al destino.
+Esta capa es fundamental para la gestión de sesiones de comunicación y el control de flujo de datos. Se encarga de:
+
+*Garantizar que los segmentos lleguen completos y en el orden correcto.
+*Administrar la transmisión de datos sin pérdida de información.
+*Proveer confiabilidad en la comunicación entre dispositivos locales y servidores externos.
+
+Se utilizan protocolos como TCP (Transmission Control Protocol) para la transmisión de datos confiable y UDP (User Datagram Protocol) en aplicaciones donde la velocidad es prioritaria, como la reproducción en streaming.
 
 ### e. Capa de Aplicación
 
-Para la situación trabajada se hace necesario proporcionar interfaces para que las aplicaciones del usuario en este caso Ana interactue con la red para gestionar la comunicación entre dispositivos y servidores;por lo cual se vio la necesidad de usar los siguientes protocolos:
+La capa de aplicación permite la interacción directa de los usuarios con la red a través de distintos servicios. En este caso, se han configurado los siguientes protocolos clave:
 
-* HTTP
-* DNS
-* DHCP
+*HTTP/HTTPS: para la visualización de contenido web, como el acceso a Netflix.
+*DNS: para la resolución de nombres de dominio, permitiendo que los dispositivos traduzcan "netflix.com" en su dirección IP real.
+*DHCP: para la asignación automática de direcciones IP a los dispositivos de la red.
+
+Estos protocolos garantizan que Anita y su familia puedan acceder a Internet de manera transparente, automatizada y sin conflictos de red.
 
 
 
