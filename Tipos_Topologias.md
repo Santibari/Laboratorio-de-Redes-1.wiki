@@ -5,6 +5,8 @@ Se opto por una topología tipo estrella, debido a que esta es la mejor para una
 * El router centraliza la conectividad, permitiendo tanto conexiones por cable como inalámbricas.
 * El modem actúa como el enlace con el proveedor de Internet, conectando la red doméstica con la infraestructura global.
 
+Esta topología en estrella es la mejor opción para una red doméstica porque mejora la estabilidad de la conexión al centralizar el tráfico en el router, permite agregar nuevos dispositivos sin afectar el rendimiento a futuro y proporciona flexibilidad al combinar conexiones cableadas e inalámbricas.
+
 ![image](https://github.com/user-attachments/assets/8c74c90b-71a8-428f-aac9-ce1174b9a377)
 
 
