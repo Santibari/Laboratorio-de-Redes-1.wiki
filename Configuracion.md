@@ -22,7 +22,7 @@ Los nodos intermedios permiten la comunicación entre los dispositivos terminale
 
 ### c. Medios de Transmición
 
-* Cable Cobre Directo - Utilizado entre la PC y el reouter, asi como entre el router y el módem con el objetivo de proporcionar conectividad entre los nodos.
+* Cable Cobre Directo - Utilizado entre la PC y el router, asi como entre el router y el módem con el objetivo de proporcionar conectividad entre los nodos.
 * Cable Coaxial - Se hace uso como medio de transmisión entre el módemy la red del proveedor (Cloud-PT) el cual ofrece un enlace fisico.
 * Wi-fi o WLAN - Lo usamos para la Lapto y el Smartphone para tener accesibilidad a la navegación con internet.
 
