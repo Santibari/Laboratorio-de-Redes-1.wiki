@@ -26,9 +26,5 @@ Los nodos intermedios permiten la comunicación entre los dispositivos terminale
 * Cable Coaxial - Se hace uso como medio de transmisión entre el módemy la red del proveedor (Cloud-PT) el cual ofrece un enlace fisico.
 * Wi-fi o WLAN - Lo usamos para la Lapto y el Smartphone para tener accesibilidad a la navegación con internet.
 
-### c. Tipos de Redes
-
-* LAN - Se hace uso del router con el objetivo de crear una red doméstica que interconecta los dispositivos locales en este caso son : PC, Laptop, Smartphone.
-* WLAN - Se usa para tener a disposición una tecnologia inalámbrica (Wi-Fi).
 
 
