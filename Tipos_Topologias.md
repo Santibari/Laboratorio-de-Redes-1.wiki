@@ -9,7 +9,15 @@ Se opto por una topología tipo estrella, debido a que esta es la mejor para una
 
 
 
-### c. Tipos de Redes
+### Tipos de Redes Implementadas
+La infraestructura de red de Anita Pérez y su familia utiliza dos tipos principales de redes:
 
-* LAN - Se hace uso del router con el objetivo de crear una red doméstica que interconecta los dispositivos locales en este caso son : PC, Laptop, Smartphone.
-* WLAN - Se usa para tener a disposición una tecnologia inalámbrica (Wi-Fi).
+### LAN (Local Area Network):
+
+Se configura mediante el router, interconectando los dispositivos dentro del hogar.
+Incluye dispositivos como la PC, la laptop y el smartphone, permitiendo la comunicación entre ellos y el acceso compartido a recursos dentro de la red local.
+### WLAN (Wireless Local Area Network):
+
+Implementada a través de la tecnología Wi-Fi proporcionada por el router.
+Permite que dispositivos como la laptop y el smartphone se conecten de forma inalámbrica, proporcionando flexibilidad y movilidad dentro del hogar.
+Utiliza protocolos de seguridad para proteger la información transmitida y evitar accesos no autorizados.
