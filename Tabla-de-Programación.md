@@ -32,7 +32,7 @@
 
 ### **Problemas y Soluciones**
 - **Conectividad:** Gabriela ajustó las configuraciones IP.
-- **Desarrollo Web de Prueba:** Cristian investigó herramientas de automatización.
+- **Capas:** Cristian investigó herramientas,validación de interfaces de comunicación y uso de tecnologias para la transmisión de datos.
 
 ### **Pruebas y Validación**
 - **Santiago ejecutó las pruebas de red** y documentó los resultados.
