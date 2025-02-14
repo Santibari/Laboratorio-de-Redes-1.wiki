@@ -50,5 +50,30 @@ La capa de aplicación permite la interacción directa de los usuarios con la re
 
 Estos protocolos garantizan que Anita y su familia puedan acceder a Internet de manera transparente, automatizada y sin conflictos de red.
 
+## Configuraciones Clave en los Dispositivos
 
+### 1. Configuración del Router (WRT300N)
+- IP del router: 192.168.0.1
+- Máscara de subred: 255.255.255.0
+- Configurado como Gateway predeterminado para los dispositivos locales.
+
+### 2. Configuración del Modem (Cable-Modem-PT)
+- Enlace entre la red local y el proveedor de Internet.
+- Conexión coaxial con el proveedor de servicios de Internet representado por Cloud-PT.
+
+### 3. Configuración de los dispositivos de Anita
+#### PC-PT y Laptop-PT:
+- Obtienen la IP dinámicamente por DHCP (192.168.0.X).
+- Gateway predeterminado: 192.168.0.1.
+- DNS: 208.67.220.220.
+
+#### Celular de Anita (SMARTPHONE-PT):
+- Se conecta al router mediante WiFi.
+- Usa la misma configuración DHCP.
+
+### 4. Configuración del Servidor de Netflix
+- IP Estática: 208.67.220.1.
+- Gateway: 208.67.220.1.
+- Servidor DNS: 208.67.220.220.
+- Servicios HTTP y HTTPS habilitados, lo que permite el acceso a páginas web.
 
