@@ -26,5 +26,21 @@ Los nodos intermedios permiten la comunicación entre los dispositivos terminale
 * Cable Coaxial - Se hace uso como medio de transmisión entre el módemy la red del proveedor (Cloud-PT) el cual ofrece un enlace fisico.
 * Wi-fi o WLAN - Lo usamos para la Lapto y el Smartphone para tener accesibilidad a la navegación con internet.
 
+## Explicación del Flujo de Datos en la Red
+
+### Conexión de dispositivos al router
+- La PC de casa se conecta al router mediante cable de cobre.
+- La laptop y el celular de Anita se conectan por WiFi.
+- Todos los dispositivos obtienen su configuración de red automáticamente a través del servidor DHCP del router.
+
+### Acceso a Internet
+1. Cuando un dispositivo, por ejemplo, la laptop de Anita, intenta acceder a Netflix, su solicitud viaja a través del router hacia el modem.
+2. El modem reenvía la solicitud a Cloud-PT (Internet).
+3. La nube redirige la solicitud al servidor de Netflix, que responde con la página web o el servicio solicitado.
+
+### Respuesta del Servidor
+1. El servidor de Netflix procesa la solicitud y envía la respuesta de vuelta a través de la misma ruta, hasta llegar al dispositivo de Anita.
+
+
 
 
