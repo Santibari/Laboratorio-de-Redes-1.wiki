@@ -68,17 +68,9 @@ Este dispositivo actúa como el núcleo de la red doméstica, permitiendo la con
 - Servidor DNS: 208.67.220.220.
 - Servicios HTTP y HTTPS habilitados, lo que permite el acceso a páginas web.
 
-## Explicación del Flujo de Datos en la Red
 
-### Conexión de dispositivos al router
-- La PC de casa se conecta al router mediante cable de cobre.
-- La laptop y el celular de Anita se conectan por WiFi.
-- Todos los dispositivos obtienen su configuración de red automáticamente a través del servidor DHCP del router.
 
-### Acceso a Internet
-1. Cuando un dispositivo, por ejemplo, la laptop de Anita, intenta acceder a Netflix, su solicitud viaja a través del router hacia el modem.
-2. El modem reenvía la solicitud a Cloud-PT (Internet).
-3. La nube redirige la solicitud al servidor de Netflix, que responde con la página web o el servicio solicitado.
+### c. Tipos de Redes
 
-### Respuesta del Servidor
-1. El servidor de Netflix procesa la solicitud y envía la respuesta de vuelta a través de la misma ruta, hasta llegar al dispositivo de Anita.
+* LAN - Se hace uso del router con el objetivo de crear una red doméstica que interconecta los dispositivos locales en este caso son : PC, Laptop, Smartphone.
+* WLAN - Se usa para tener a disposición una tecnologia inalámbrica (Wi-Fi).
