@@ -1,5 +1,7 @@
+# Topología de Red Utilizada
+
 Se analizo la problemática propuesta en el laboratorio acerca de la red de Anita Pérez y su familia.
-Se opto por una topología tipo estrella.
+Se opto por una topología tipo estrella, debido a que esta es la mejor para una red LAN de casa que no hará uso de muchos dispositivos.
 
 ![image](https://github.com/user-attachments/assets/8c74c90b-71a8-428f-aac9-ce1174b9a377)
 
