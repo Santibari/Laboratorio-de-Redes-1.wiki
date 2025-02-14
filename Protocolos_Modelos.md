@@ -25,18 +25,18 @@ Estos protocolos garantizan que los datos sean enviados de forma estructurada y 
 
 En esta capa se manejan las direcciones IP y el enrutamiento de paquetes, asegurando que los datos viajen entre la red local y los servidores de Netflix en Internet. Se implementaron:
 
-*Direcciones IP asignadas dinámicamente con DHCP, facilitando la configuración de la red sin intervención manual.
-*El router como puerta de enlace predeterminada (192.168.0.1), permitiendo la comunicación entre los dispositivos locales y el exterior.
-*Manejo de rutas para la correcta entrega de los paquetes, asegurando que las solicitudes de acceso a Netflix lleguen a su destino y las respuestas sean devueltas de manera eficiente.
+* Direcciones IP asignadas dinámicamente con DHCP, facilitando la configuración de la red sin intervención manual.
+* El router como puerta de enlace predeterminada (192.168.0.1), permitiendo la comunicación entre los dispositivos locales y el exterior.
+* Manejo de rutas para la correcta entrega de los paquetes, asegurando que las solicitudes de acceso a Netflix lleguen a su destino y las respuestas sean devueltas de manera eficiente.
 
 
 ### d. Capa de Transporte
 
 Esta capa es fundamental para la gestión de sesiones de comunicación y el control de flujo de datos. Se encarga de:
 
-*Garantizar que los segmentos lleguen completos y en el orden correcto.
-*Administrar la transmisión de datos sin pérdida de información.
-*Proveer confiabilidad en la comunicación entre dispositivos locales y servidores externos.
+* Garantizar que los segmentos lleguen completos y en el orden correcto.
+* Administrar la transmisión de datos sin pérdida de información.
+* Proveer confiabilidad en la comunicación entre dispositivos locales y servidores externos.
 
 Se utilizan protocolos como TCP (Transmission Control Protocol) para la transmisión de datos confiable y UDP (User Datagram Protocol) en aplicaciones donde la velocidad es prioritaria, como la reproducción en streaming.
 
@@ -44,9 +44,9 @@ Se utilizan protocolos como TCP (Transmission Control Protocol) para la transmis
 
 La capa de aplicación permite la interacción directa de los usuarios con la red a través de distintos servicios. En este caso, se han configurado los siguientes protocolos clave:
 
-*HTTP/HTTPS: para la visualización de contenido web, como el acceso a Netflix.
-*DNS: para la resolución de nombres de dominio, permitiendo que los dispositivos traduzcan "netflix.com" en su dirección IP real.
-*DHCP: para la asignación automática de direcciones IP a los dispositivos de la red.
+* HTTP/HTTPS: para la visualización de contenido web, como el acceso a Netflix.
+* DNS: para la resolución de nombres de dominio, permitiendo que los dispositivos traduzcan "netflix.com" en su dirección IP real.
+* DHCP: para la asignación automática de direcciones IP a los dispositivos de la red.
 
 Estos protocolos garantizan que Anita y su familia puedan acceder a Internet de manera transparente, automatizada y sin conflictos de red.
 
